@@ -1,0 +1,55 @@
+THIS FOLDER = ONLY THE LANDING PAGE (separate from main Aicist code)
+====================================================================
+
+What is in this repo?
+  - index.html   (your public website)
+  - vercel.json  (tiny Vercel config)
+  Nothing else. No database, no login app, no secrets.
+
+PART 1 — Create a NEW empty repo on GitHub (2 minutes)
+------------------------------------------------------
+1. Open https://github.com/new
+2. Repository name: aicist-landing   (or any name you like)
+3. Description: Aicist public landing page
+4. Choose Public
+5. Do NOT add README, .gitignore, or license (we already have files)
+6. Click "Create repository"
+
+PART 2 — Push this folder to that new repo (copy these commands)
+-----------------------------------------------------------------
+Open PowerShell and run ONE LINE AT A TIME:
+
+  cd c:\aicist-landing
+
+  git remote add origin https://github.com/YOUR-GITHUB-USERNAME/aicist-landing.git
+
+  (Replace YOUR-GITHUB-USERNAME with your real GitHub username.)
+
+  git push -u origin main
+
+If it asks you to log in to GitHub, sign in.
+
+PART 3 — Connect ONLY this repo to Vercel (new project)
+-------------------------------------------------------
+1. https://vercel.com/dashboard
+2. Add New → Project
+3. Import the repo: aicist-landing   (NOT the big Aicist repo)
+4. Root Directory: leave as .  (dot = whole repo = only index.html anyway)
+5. Build command: empty
+6. Project name: aicist-landing  (new name — not your old Vercel project)
+7. Deploy
+
+Done. Your marketing URL is separate from your other Vercel project and from the full app.
+
+WHEN YOU UPDATE THE LANDING PAGE LATER
+--------------------------------------
+1. Edit c:\Aicist\public\index.html in the main project
+2. Copy to this folder:
+     Copy-Item c:\Aicist\public\index.html c:\aicist-landing\index.html -Force
+3. In PowerShell:
+     cd c:\aicist-landing
+     git add index.html
+     git commit -m "Update landing page"
+     git push
+
+Vercel will redeploy automatically if Git is connected.
