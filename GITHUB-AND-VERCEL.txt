@@ -9,7 +9,7 @@ What is in this repo?
 PART 1 — Create a NEW empty repo on GitHub (2 minutes)
 ------------------------------------------------------
 1. Open https://github.com/new
-2. Repository name: aicist-landing   (or any name you like)
+2. Repository name: aicistlandlingvercel
 3. Description: Aicist public landing page
 4. Choose Public
 5. Do NOT add README, .gitignore, or license (we already have files)
@@ -21,9 +21,7 @@ Open PowerShell and run ONE LINE AT A TIME:
 
   cd c:\aicist-landing
 
-  git remote add origin https://github.com/YOUR-GITHUB-USERNAME/aicist-landing.git
-
-  (Replace YOUR-GITHUB-USERNAME with your real GitHub username.)
+  git remote add origin https://github.com/salehashaukat/aicistlandlingvercel.git
 
   git push -u origin main
 
@@ -33,7 +31,7 @@ PART 3 — Connect ONLY this repo to Vercel (new project)
 -------------------------------------------------------
 1. https://vercel.com/dashboard
 2. Add New → Project
-3. Import the repo: aicist-landing   (NOT the big Aicist repo)
+3. Import the repo: aicistlandlingvercel   (NOT the big Aicist repo)
 4. Root Directory: leave as .  (dot = whole repo = only index.html anyway)
 5. Build command: empty
 6. Project name: aicist-landing  (new name — not your old Vercel project)
